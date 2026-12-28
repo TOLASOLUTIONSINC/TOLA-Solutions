@@ -4,11 +4,11 @@ export const SITE_INFO = {
   name: 'Tola Solutions, Inc.',
   tagline: 'Empowering Youth. Uplifting Communities.',
   mission:
-    'TOLA Solutions connects youth and families with meaningful resources that support life-skills training, personal development, and community engagement. Through peer mentoring, after-school mentoring, homework assistance, and youth development opportunities, we help young people build confidence, develop important life skills, and pursue positive paths for the future.',
+    'TOLA Solutions is a youth mentoring and human services organization that connects youth and families with meaningful resources that support personal development, life-skills training, and community engagement. Through peer mentoring, after-school mentoring, family support, and youth development opportunities, we help young people build confidence, develop important life skills, and pursue positive paths for the future.',
   aboutIntro:
-    'TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring organization supporting youth and families across Central Florida through peer mentorship, life-skills training, and community engagement.',
+    'TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring and human services organization supporting youth and families across Central Florida through peer mentorship, life-skills training, and community engagement.',
   structureDisclaimer:
-    'Our Structure: TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring organization. We are not a school, university, or accredited educational institution.',
+    'Our Structure: TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring and human services organization. We are not a school, university, or accredited educational institution.',
   phonePrimary: '(386) 259-5542',
   phoneSecondary: '386-880-4106',
   email: 'info@tolasolutions.org',
@@ -100,17 +100,17 @@ export const PROGRAMS: ProgramItem[] = [
   },
   {
     id: 'enrichment-programs',
-    title: 'After-School Mentoring & Smart Skills Building',
-    subtitle: 'Peer Mentoring, Homework Assistance, & Life Skills',
+    title: 'After-School Mentoring & Life Skills',
+    subtitle: 'Peer Mentoring, Life Skills, & Family Support',
     description:
-      'TOLA Solutions is expanding its programs to include peer mentoring, homework assistance, life-skills training, and youth enrichment activities designed to support youth and families across Central Florida. These programs provide safe spaces for personal growth, study skills workshops, and positive encouragement, helping young people develop the confidence and practical tools they need to thrive.',
+      'TOLA Solutions is expanding its programs to include peer mentoring, life-skills training, and youth enrichment activities designed to support youth and families across Central Florida. These programs provide safe spaces for personal growth, trusted relationships, and positive encouragement, helping young people develop the confidence and practical tools they need to thrive.',
     image:
-      '/images/site/homework-help.jpg',
+      '/images/site/volunteer-helping.jpg',
     highlights: [
-      'Individualized peer mentoring & homework assistance',
+      'Individualized peer mentoring with a consistent, caring role model',
       'Adaptive approaches supporting diverse developmental abilities',
-      'Study skills workshops, reading enrichment, and practical math practice',
-      'Access to life-skills training, interactive enrichment tools, and collaborative projects',
+      'Goal planning, communication, and everyday problem solving',
+      'Life-skills training and group activities, with mentors on hand for everyday needs, including homework',
     ],
   },
   {
@@ -135,7 +135,7 @@ export const FINANCIAL_ALLOCATION = [
     category: 'Direct Youth Programs & Mentorship',
     percentage: 85,
     description:
-      'Peer mentorship hours, study skills and homework assistance materials, life-skills training workshops, and individual developmental support.',
+      'Peer mentorship hours, mentoring activity materials, life-skills training workshops, and individual developmental support.',
     color: '#0791AE',
   },
   {
@@ -182,12 +182,12 @@ export const ORGANIZATION_FAQS: FaqItem[] = [
   {
     question: 'What is the primary mission of TOLA Solutions Inc.?',
     answer:
-      'TOLA Solutions Inc. is an official 501(c)(3) nonprofit youth mentoring organization. Our primary mission is connecting youth and families with meaningful resources that support life-skills training, personal development, and community engagement through peer mentoring and homework assistance.',
+      'TOLA Solutions Inc. is an official 501(c)(3) nonprofit youth mentoring and human services organization. Our primary mission is connecting youth and families with meaningful resources that support personal development, life-skills training, and community engagement through peer mentoring and family support.',
   },
   {
     question: 'Is TOLA Solutions an accredited school or tutoring agency?',
     answer:
-      'No. TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring organization. We are not a school, university, or accredited educational institution. Our programs emphasize peer mentoring, life-skills enrichment, and community inclusion.',
+      'No. TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring and human services organization. We are not a school, university, or accredited educational institution. Our programs center on peer mentoring, life skills, and community inclusion. A mentor may help with homework along the way, but we are not a tutoring service.',
   },
   {
     question: 'Who is eligible to participate in TOLA Solutions programs?',
@@ -197,7 +197,7 @@ export const ORGANIZATION_FAQS: FaqItem[] = [
   {
     question: 'How are donations and grant funds utilized?',
     answer:
-      'We maintain strict financial transparency: 85% of all funds directly support youth mentorship, homework assistance, and life-skills workshops; 10% supports inclusive community events like Sneakers & Smiles; and 5% maintains administrative and operational governance.',
+      'We maintain strict financial transparency: 85% of all funds directly support youth mentorship and life-skills workshops; 10% supports inclusive community events like Sneakers & Smiles; and 5% maintains administrative and operational governance.',
   },
   {
     question: 'How can I verify your 501(c)(3) tax-exempt status?',
@@ -264,7 +264,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       'How pairing young individuals facing developmental or mental health challenges with caring mentors builds confidence, resilience, and lifelong skills.',
     image:
-      '/images/site/mentor-homework.jpg',
+      '/images/site/youth-mentorship.jpg',
     readTime: '5 min read',
     content: [
       'Every young person deserves to have someone in their corner who believes in their strengths and listens to their hopes. For at-risk youth and individuals with exceptionalities, positive role models are often the catalyst for transformative breakthroughs.',
@@ -278,13 +278,13 @@ export const BLOG_POSTS: BlogPost[] = [
     date: 'December 2024',
     category: 'Program Updates',
     excerpt:
-      'TOLA Solutions announces expanded peer mentoring, homework assistance, and life-skills workshops for youth and young adults in Volusia and Lake counties.',
+      'TOLA Solutions announces expanded peer mentoring and life-skills workshops for youth and young adults in Volusia and Lake counties.',
     image:
-      '/images/site/after-school.jpg',
+      '/images/site/community-smiles.jpg',
     readTime: '3 min read',
     content: [
       'We are thrilled to announce new expansions to our community youth programming across Central Florida. Recognizing that traditional environments can sometimes be challenging for young people with diverse developmental needs, we are launching tailored one-on-one and small group peer mentoring workshops.',
-      'Our approach integrates positive role modeling with compassionate homework assistance and life-skills training, ensuring each young person develops essential daily living habits, communication, and emotional resilience at their own pace.',
+      'Our approach integrates positive role modeling with life-skills training and everyday support, including homework, ensuring each young person develops essential daily living habits, communication, and emotional resilience at their own pace.',
       'Parents and caregivers interested in having their youth participate can submit an inquiry on our Get Involved page or contact us directly at info@tolasolutions.org.',
     ],
   },

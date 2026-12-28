@@ -61,7 +61,7 @@ export function ActionModal({ isOpen, type, onClose, onNavigate }: ModalProps) {
     contact: 'Get in Touch with TOLA Solutions',
     donate: 'Support TOLA Community Impact Fund',
     'google-form': 'Contact TOLA Solutions',
-    apply: 'After-School Mentoring & Smart Skills Building',
+    apply: 'After-School Mentoring & Life Skills',
     workspace: 'Administrator Portal',
   };
 
@@ -71,7 +71,7 @@ export function ActionModal({ isOpen, type, onClose, onNavigate }: ModalProps) {
     contact: 'Have questions or need assistance? Reach out directly and we will respond promptly.',
     donate: '100% of your tax-deductible gift directly funds youth mentoring, supplies, and community programs.',
     'google-form': 'Reach out to our team directly. Inquiries route exclusively to info@tolasolutions.org.',
-    apply: 'Learn more and get involved with our peer mentoring and smart skills development programs.',
+    apply: 'Learn more and get involved with our peer mentoring and life-skills programs.',
     workspace: 'Administrator controls and email dispatch settings for authorized personnel.',
   };
 
@@ -387,7 +387,7 @@ export function ActionModal({ isOpen, type, onClose, onNavigate }: ModalProps) {
                   >
                     <option value="">Select volunteer interest...</option>
                     <option value="mentorship">One-on-One Peer Mentorship</option>
-                    <option value="homework-assistance">Homework Assistance & Smart Skills</option>
+                    <option value="after-school-mentoring">After-School Mentoring & Life Skills</option>
                     <option value="events">Events & Activities (e.g. Sneakers & Smiles)</option>
                     <option value="administrative">Administrative & Community Outreach</option>
                   </select>

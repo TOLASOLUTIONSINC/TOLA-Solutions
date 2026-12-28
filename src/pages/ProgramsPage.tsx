@@ -20,7 +20,7 @@ export function ProgramsPage({ onNavigate, onOpenModal }: ProgramsPageProps) {
             Programs & Impact
           </h1>
           <p className="text-lg sm:text-xl text-[#FAF8F4]/95 max-w-3xl mx-auto font-light leading-relaxed">
-            Delivering holistic peer mentorship, after-school mentoring, homework assistance, and uplifting community
+            Delivering holistic peer mentorship, after-school mentoring, life-skills training, and uplifting community
             spaces for Central Florida's at-risk youth and neurodivergent individuals.
           </p>
         </div>

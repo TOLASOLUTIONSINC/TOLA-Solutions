@@ -5,16 +5,16 @@ export const SITE_URL = 'https://tolasolutions.org';
 
 export const PAGE_META: Record<PageRoute, { title: string; description: string }> = {
   home: {
-    title: 'TOLA Solutions, Inc. | Youth Mentoring Nonprofit in Deltona & Central Florida',
-    description: 'TOLA Solutions, Inc. is a 501(c)(3) youth mentoring nonprofit in Deltona, Florida, serving Volusia, Lake and Seminole Counties with peer mentoring, after-school mentoring, homework help and life-skills training.',
+    title: 'TOLA Solutions, Inc. | Youth Mentoring & Human Services in Deltona, Florida',
+    description: 'TOLA Solutions, Inc. is a 501(c)(3) youth mentoring nonprofit in Deltona, Florida, offering human services for youth and families in Volusia, Lake and Seminole Counties: peer mentoring, after-school mentoring and life skills.',
   },
   about: {
     title: 'About TOLA Solutions | Our Mission, Story & Board',
-    description: 'Meet TOLA Solutions, Inc., a community-based 501(c)(3) youth mentoring organization in Central Florida: our mission, our story and the board behind it.',
+    description: 'Meet TOLA Solutions, Inc., a community-based 501(c)(3) youth mentoring and human services organization in Central Florida: our mission, our story and the board behind it.',
   },
   programs: {
-    title: 'Youth Programs | Mentoring, Homework Help & Life Skills | TOLA Solutions',
-    description: 'Peer mentoring, after-school mentoring, homework assistance, life-skills training and youth development programs for families across Volusia, Lake and Seminole Counties, Florida.',
+    title: 'Youth Programs | Mentoring, Life Skills & Family Support | TOLA Solutions',
+    description: 'Peer mentoring, after-school mentoring, life-skills training, community inclusion and youth development programs for families across Volusia, Lake and Seminole Counties, Florida.',
   },
   'get-involved': {
     title: 'Get Involved | Volunteer, Partner or Mentor | TOLA Solutions',
@@ -26,7 +26,7 @@ export const PAGE_META: Record<PageRoute, { title: string; description: string }
   },
   donation: {
     title: 'Donate | Support Youth Mentoring in Central Florida | TOLA Solutions',
-    description: 'Give to the TOLA Solutions Community Impact Fund. Your tax-deductible donation to our 501(c)(3) supports mentoring, homework help and life skills for Central Florida youth.',
+    description: 'Give to the TOLA Solutions Community Impact Fund. Your tax-deductible donation to our 501(c)(3) supports mentoring, life skills and community inclusion for Central Florida youth.',
   },
   blogs: {
     title: 'Blog | News & Stories from TOLA Solutions',

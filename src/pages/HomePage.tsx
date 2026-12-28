@@ -158,10 +158,9 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
             id="hero-description"
             className="mt-6 sm:mt-8 text-lg sm:text-xl lg:text-2xl text-[#FAF8F4]/95 max-w-4xl mx-auto leading-relaxed font-light"
           >
-            TOLA Solutions is a nonprofit organization dedicated to empowering youth in Central
-            Florida, especially those facing mental health or developmental challenges. Through
-            peer mentorship, after-school mentoring, homework assistance, and community-based youth
-            programs, we help young people build confidence, strengthen life skills, and reach their
+            TOLA Solutions is a youth mentoring and human services nonprofit empowering youth in
+            Central Florida, especially those facing mental health or developmental challenges. Through
+            peer mentorship, after-school mentoring, family support, and community-based youth programs, we help young people build confidence, strengthen life skills, and reach their
             full potential in a supportive and inclusive environment.
           </p>
 
@@ -215,7 +214,7 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
                   {SITE_INFO.mission}
                 </p>
                 <div className="p-4 rounded-xl bg-amber-50/90 border border-[#D2A933]/50 text-stone-800 text-xs sm:text-sm leading-relaxed">
-                  <strong className="text-stone-900">Nonprofit Structure Disclosure:</strong> TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring organization. We are not a school, university, or accredited educational institution.
+                  <strong className="text-stone-900">Nonprofit Structure Disclosure:</strong> TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring and human services organization. We are not a school, university, or accredited educational institution.
                 </div>
               </div>
 
@@ -245,8 +244,8 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
                     <Sparkles className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-sm text-stone-900">Smart Skills Building</h3>
-                    <p className="text-xs text-stone-600 mt-0.5">Study skills workshops, homework assistance, and goal planning</p>
+                    <h3 className="font-bold text-sm text-stone-900">Family & Community Support</h3>
+                    <p className="text-xs text-stone-600 mt-0.5">Caregiver networking, inclusive events, and community partnerships</p>
                   </div>
                 </div>
               </div>
@@ -272,13 +271,13 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             <div className="group overflow-hidden rounded-2xl shadow-md border border-stone-200 bg-white">
               <img
-                src="/images/site/inclusive-learning.jpg"
-                alt="Youth learning and creative engagement"
+                src="/images/site/inclusion-family.jpg"
+                alt="A family sharing a hug outdoors"
                 className="w-full h-72 object-cover transition-transform duration-300 group-hover:scale-105"
                 referrerPolicy="no-referrer"
               />
               <div className="p-4 bg-white text-stone-700 text-sm font-medium">
-                Compassionate guidance & inclusive learning spaces
+                Compassionate support for youth and their families
               </div>
             </div>
 
@@ -336,7 +335,7 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
               Empowering Central Florida Youth
             </h3>
             <p className="mt-3 text-lg text-stone-600 max-w-2xl mx-auto">
-              Focused programs designed to cultivate leadership, knowledge, and social connection.
+              Focused programs designed to cultivate leadership, life skills, and social connection.
             </p>
           </div>
 
@@ -376,26 +375,26 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
               </div>
             </div>
 
-            {/* Smart Skills Building & Life Skills Card */}
+            {/* After-School Mentoring & Life Skills Card */}
             <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200 flex flex-col justify-between hover:shadow-md transition-shadow">
               <div className="space-y-6">
                 <div className="rounded-2xl overflow-hidden shadow-inner h-64 sm:h-72">
                   <img
-                    src="/images/site/homework-help.jpg"
-                    alt="Youth smart skills building and peer mentoring"
+                    src="/images/site/volunteer-helping.jpg"
+                    alt="A volunteer mentor helping a young person"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
                   />
                 </div>
                 <div>
                   <h5 className="text-2xl font-bold font-serif text-[#0791AE] mb-3">
-                    Smart Skills Building & Life Skills
+                    After-School Mentoring & Life Skills
                   </h5>
                   <p className="text-stone-700 leading-relaxed text-base sm:text-lg">
-                    TOLA Solutions is expanding its programs to include peer mentoring, homework
-                    assistance, life-skills training, and community smart skills building activities designed to
-                    support youth and families across Central Florida. These programs provide safe
-                    spaces for personal growth, study skills workshops, and positive encouragement,
+                    TOLA Solutions is expanding its programs to include peer mentoring, life-skills
+                    training, and community activities designed to support youth and families across
+                    Central Florida. These programs provide safe spaces for personal growth, trusted
+                    relationships, and positive encouragement,
                     helping young people develop the skills and confidence they need to thrive.
                   </p>
                 </div>
@@ -406,7 +405,7 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
                   onClick={() => onNavigate('programs')}
                   className="inline-flex items-center gap-2 text-[#0791AE] font-bold hover:underline text-sm uppercase tracking-wider"
                 >
-                  <span>Explore smart skills building programs</span>
+                  <span>Explore mentoring & life-skills programs</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>

@@ -20,7 +20,7 @@ export function GetInvolvedPage({ onNavigate, onOpenModal }: GetInvolvedPageProp
             Be Part of the Change
           </h1>
           <p className="text-lg sm:text-xl text-[#FAF8F4]/95 max-w-2xl mx-auto font-light leading-relaxed">
-            Whether you are an educator ready to mentor youth, a compassionate community member looking to volunteer, or an organization eager to partner, there is a place for you at TOLA Solutions.
+            Whether you are ready to mentor a young person, a compassionate community member looking to volunteer, or an organization eager to partner, there is a place for you at TOLA Solutions.
           </p>
         </div>
       </section>

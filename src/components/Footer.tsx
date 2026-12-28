@@ -101,10 +101,10 @@ export function Footer({ onNavigate, onOpenModal }: FooterProps) {
               </h5>
             </div>
             <p className="text-[#FAF8F4]/95 text-base sm:text-lg leading-relaxed font-light">
-              TOLA Solutions connects youth and families with meaningful resources that support
-              life-skills training, personal development, and community engagement. Through peer
-              mentoring, after-school mentoring, homework assistance, and youth development
-              opportunities, we help young people build confidence, develop important life skills,
+              TOLA Solutions is a youth mentoring and human services organization that connects youth
+              and families with meaningful resources that support personal development, life-skills
+              training, and community engagement. Through peer mentoring, after-school mentoring,
+              family support, and youth development opportunities, we help young people build confidence, develop important life skills,
               and pursue positive paths for the future.
             </p>
             <div className="pt-2 text-sm text-[#FAF8F4]/90 font-medium">

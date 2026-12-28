@@ -137,7 +137,7 @@ export function GoogleWorkspacePanel({ onClose }: GoogleWorkspacePanelProps) {
         user?.displayName || 'Test Visitor',
         user?.email || 'visitor@example.com',
         '(386) 555-0199',
-        'Peer Mentorship & Homework Assistance',
+        'Peer Mentorship & Life Skills',
         'Excited to support TOLA Solutions youth programs!',
       ]);
       setStatusType('success');

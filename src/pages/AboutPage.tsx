@@ -70,7 +70,7 @@ export function AboutPage({ onNavigate, onOpenModal }: AboutPageProps) {
                 className="p-6 rounded-2xl bg-amber-50/80 border-2 border-[#D2A933]/60 shadow-xs text-stone-900"
               >
                 <p className="text-base sm:text-lg leading-relaxed">
-                  <strong className="font-bold text-stone-900">Our Structure:</strong> TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring organization. We are not a school, university, or accredited educational institution.
+                  <strong className="font-bold text-stone-900">Our Structure:</strong> TOLA Solutions Inc. is a community-based 501(c)(3) youth mentoring and human services organization. We are not a school, university, or accredited educational institution.
                 </p>
               </div>
 
@@ -79,8 +79,8 @@ export function AboutPage({ onNavigate, onOpenModal }: AboutPageProps) {
                   Mission Statement
                 </span>
                 <p className="text-lg font-light leading-relaxed">
-                  To connect youth and families with meaningful resources that support life-skills training,
-                  personal development, and community engagement through peer mentoring and homework assistance.
+                  To connect youth and families with meaningful resources that support personal development,
+                  life-skills training, and community engagement through peer mentoring and family support.
                 </p>
               </div>
             </div>
@@ -88,8 +88,8 @@ export function AboutPage({ onNavigate, onOpenModal }: AboutPageProps) {
             <div className="lg:col-span-5 space-y-4">
               <div className="rounded-3xl overflow-hidden shadow-lg border border-stone-200">
                 <img
-                  src="/images/site/inclusive-learning.jpg"
-                  alt="Inclusive learning and support"
+                  src="/images/site/youth-mentorship.jpg"
+                  alt="A mentor talking with a group of young people under a tree"
                   className="w-full h-80 sm:h-96 object-cover"
                   referrerPolicy="no-referrer"
                 />
@@ -115,8 +115,8 @@ export function AboutPage({ onNavigate, onOpenModal }: AboutPageProps) {
               MEET OUR BOARD MEMBERS
             </h2>
             <p className="text-stone-600 max-w-2xl mx-auto text-base sm:text-lg font-light">
-              Our dedicated leadership team brings together decades of experience in education,
-              healthcare, business, behavioral therapy, and community advocacy.
+              Our dedicated leadership team brings together decades of experience in human services,
+              healthcare, education, business, behavioral therapy, and community advocacy.
             </p>
           </div>
 
@@ -192,7 +192,7 @@ export function AboutPage({ onNavigate, onOpenModal }: AboutPageProps) {
             Want to collaborate or join our leadership network?
           </h3>
           <p className="text-lg text-[#FAF8F4]/90">
-            We welcome community leaders, educators, and volunteers who share our vision of upliftment.
+            We welcome community leaders, caregivers, and volunteers who share our vision of upliftment.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button

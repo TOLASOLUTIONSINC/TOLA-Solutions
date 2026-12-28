@@ -32,7 +32,7 @@ export function DonationPage({ onNavigate, onOpenModal }: DonationPageProps) {
   const [customAmount, setCustomAmount] = useState<string>('');
 
   const tiers = [
-    { amount: 25, label: '$25', impact: 'Helps support youth activity supplies and study materials' },
+    { amount: 25, label: '$25', impact: 'Helps support supplies for mentoring and youth activities' },
     { amount: 50, label: '$50', impact: 'Helps fund mentorship hours and life skills programming' },
     { amount: 100, label: '$100', impact: 'Helps expand community-based support & family workshops' },
     { amount: 250, label: '$250', impact: 'Sponsors youth participation in inclusive events like Sneakers & Smiles' },
@@ -104,7 +104,7 @@ export function DonationPage({ onNavigate, onOpenModal }: DonationPageProps) {
                 </div>
 
                 <p className="text-stone-600 text-base">
-                  Help us expand peer mentorship, homework assistance, and community programming for youth
+                  Help us expand peer mentorship, life-skills training, and community programming for youth
                   and families in Central Florida.
                 </p>
 
@@ -288,7 +288,7 @@ export function DonationPage({ onNavigate, onOpenModal }: DonationPageProps) {
                       $25
                     </span>
                     <p className="text-stone-700 font-medium pt-0.5">
-                      helps support activity supplies and study materials for homework assistance
+                      helps support supplies for mentoring and youth activities
                     </p>
                   </div>
 
@@ -328,7 +328,7 @@ export function DonationPage({ onNavigate, onOpenModal }: DonationPageProps) {
 
               <div className="lg:col-span-5 rounded-2xl overflow-hidden shadow-inner aspect-4/5 bg-stone-100">
                 <img
-                  src="/images/site/school-supplies.jpg"
+                  src="/images/site/partnership.jpg"
                   alt="Ways donations help TOLA Solutions"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
