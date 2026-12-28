@@ -87,7 +87,7 @@ export function ThankYouPage({ onNavigate, onOpenModal }: ThankYouPageProps) {
           timeline: 'Instant Receipt Delivered',
           nextSteps: [
             'Your 501(c)(3) tax-deductible contribution receipt will be issued via Zeffy.',
-            '100% of your donation is deployed directly to youth mentoring and life-skills programming.',
+            '85% of your donation supports youth programs and mentorship, 10% community events, and 5% administration.',
             'You will receive updates on our community programs and youth milestones.',
           ],
         };

@@ -69,7 +69,7 @@ export function ActionModal({ isOpen, type, onClose, onNavigate }: ModalProps) {
     volunteer: 'Lend your time, passion, and skills to mentor youth and support community events across Central Florida.',
     partner: 'Collaborate with community youth centers, faith-based groups, or civic organizations across Central Florida.',
     contact: 'Have questions or need assistance? Reach out directly and we will respond promptly.',
-    donate: '100% of your tax-deductible gift directly funds youth mentoring, supplies, and community programs.',
+    donate: 'Your tax-deductible gift supports TOLA: 85% youth programs and mentorship, 10% community events, and 5% administration.',
     'google-form': 'Reach out to our team directly. Inquiries route exclusively to info@tolasolutions.org.',
     apply: 'Learn more and get involved with our peer mentoring and life-skills programs.',
     workspace: 'Administrator controls and email dispatch settings for authorized personnel.',

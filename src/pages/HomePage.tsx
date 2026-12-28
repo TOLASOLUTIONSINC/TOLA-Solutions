@@ -445,7 +445,7 @@ export function HomePage({ onNavigate, onOpenModal }: HomePageProps) {
                 </h4>
               </div>
               <div className="text-sm text-stone-600 bg-white px-4 py-2 rounded-xl border border-stone-200 shrink-0">
-                <span className="font-bold text-stone-900">0% Platform Fee</span> via Zeffy • 100% to Mission
+                <span className="font-bold text-stone-900">0% Platform Fee</span> via Zeffy
               </div>
             </div>
 

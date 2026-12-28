@@ -215,7 +215,7 @@ export const DONATION_FAQS: FaqItem[] = [
   {
     question: 'How do I donate?',
     answer:
-      'Click the donation link to visit our secure community partner page on Zeffy, or choose one of our giving tiers. It takes less than two minutes and 100% of your donation goes directly to supporting our youth programs with zero platform processing fees.',
+      'Click the donation link to visit our secure community partner page on Zeffy, or choose one of our giving tiers. It takes less than two minutes, and Zeffy charges zero platform processing fees, so your full gift reaches TOLA Solutions. We use 85% for youth programs, 10% for community events, and 5% for administration.',
   },
   {
     question: 'Is my donation secure?',
@@ -230,7 +230,7 @@ export const DONATION_FAQS: FaqItem[] = [
   {
     question: 'Where do donations go?',
     answer:
-      'Funds directly support community youth programs in Central Florida, including peer mentoring sessions, life-skills workshops, volunteer mentor training, and safe inclusive community events like Sneakers & Smiles.',
+      '85% goes to youth programs and mentorship in Central Florida, including peer mentoring sessions, life-skills workshops, and volunteer mentor training. 10% goes to inclusive community events like Sneakers & Smiles, and 5% covers administration.',
   },
   {
     question: 'Who can I contact for help or questions about giving?',

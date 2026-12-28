@@ -115,7 +115,7 @@ export function GetInvolvedPage({ onNavigate, onOpenModal }: GetInvolvedPageProp
             Can’t volunteer in person? Support our Impact Fund!
           </h3>
           <p className="text-lg text-[#FAF8F4]/95 font-light">
-            Every dollar goes directly toward youth activity supplies, mentorship resources, and inclusive community events for local youth.
+            Your gift supports local youth: 85% goes to youth programs and mentorship, 10% to inclusive community events, and 5% to administration.
           </p>
           <div className="pt-2">
             <button
